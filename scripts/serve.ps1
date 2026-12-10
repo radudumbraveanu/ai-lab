@@ -3,7 +3,7 @@ param(
     [int]$Port = 8081
 )
 
-# marp-cli is installed per-year folder (e.g. 2026/), so run from there
+# marp-cli is installed in the talks/ folder, so run from there
 Push-Location (Join-Path $PSScriptRoot "..\$Dir")
 try {
     $env:PORT = $Port
