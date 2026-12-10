@@ -14,10 +14,10 @@ npx marp 2026-11-14_Navigating_Complexity_with_GenAI.md --pdf --allow-local-file
 
 ## Live preview
 
-From the repository root:
+From this folder:
 
 ```powershell
-scripts/serve.ps1 talks
+./serve.ps1
 ```
 
 Then open http://localhost:8081.
