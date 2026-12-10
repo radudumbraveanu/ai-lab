@@ -5,3 +5,4 @@
 - [Qwen3.5 9B](https://claude.ai/artifact/3a7ABWCVRJJau7dELRNG6L)
 - [Embedding Models](https://claude.ai/artifact/83qjWRFDU3ELpkmCadhpLZ)
 - [Brain vs LLM Neurons](https://claude.ai/artifact/9hpTieAukiKP7nAQV2upYm)
+- [Culorile în turcă](https://claude.ai/artifact/Lac3wuuAF9H2MYQkwMuzva) (in Romanian)

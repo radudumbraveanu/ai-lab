@@ -1,4 +1,4 @@
-# bitconf
+# ai-lab
 
 Slides and code from my conference talks, in [`talks/`](talks/).
 
