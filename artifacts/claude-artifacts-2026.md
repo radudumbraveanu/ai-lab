@@ -7,3 +7,4 @@
 - [Iarbă, tufă sau copac](https://claude.ai/artifact/Mf3xjNvUrw9NpezqiXsFJ8) (Science lesson, grade 3, in Romanian)
 - [Culorile în limba turcă](https://claude.ai/artifact/Lac3wuuAF9H2MYQkwMuzva) (in Romanian)
 - [When DO NOTHING fails](https://claude.ai/artifact/SyN36eJX4rBQ2qZVpQ1xFQ) (PostgreSQL)
+- [PowerShell ampersand lesson](https://claude.ai/artifact/SxoGm9hrXssff6jL7DkVv2) (PowerShell)
